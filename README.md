@@ -1,38 +1,42 @@
-# Simple To-Do Flutter App 🚀
+# Flutter Task Manager App 📝
 
-A clean, minimal, and stateful To-Do application built with Flutter. This project was developed as part of my learning journey to master Flutter, cross-platform mobile development, and state management logic.
+A clean, responsive, and functional To-Do application built with Flutter. This project was developed to gain hands-on experience with cross-platform mobile app development, screen navigation, and reactive state management in Dart.
 
-## 📱 App Preview
-- **Home Screen:** Displays a structured list of your daily tasks inside clean Material Cards. Shows an empty state message when no tasks are available.
-- **Add Task Screen:** A dedicated screen with a stylized input field (TextField) and a save button to create new tasks seamlessly.
+---
 
-## 🛠️ Features Implemented
-- **Dynamic List Views:** Utilizes `ListView.builder` for rendering items efficiently.
-- **Bi-directional Navigation:** Implemented robust routing using `Navigator.push` and `Navigator.pop`.
-- **Data Transfer Between Screens:** Learned how to pass typed data from a child screen back to the parent screen using asynchronous `.then()` futures.
-- **Stateful Architecture:** Upgraded from `Stateless` to `StatefulWidget` to use `setState()` for real-time UI refreshing.
+## 🚀 Overview
 
-## 🧠 What I Learned From This Project
+The application provides a seamless flow for managing daily tasks:
+- **Home Dashboard (`app.dart`):** Displays an overview of current tasks in styled Material Cards. If no tasks are present, a friendly empty-state prompt encourages the user to add one.
+- **Task Input Screen (`add_task_screen.dart`):** Features a clean input form with an outlined `TextField` and action button to handle new task creation.
 
-Building this app helped me clear foundational concepts that are crucial for high-growth startups and complex software engineering:
+---
 
-1. **Widget Tree & Context Hierarchy:** - Understood the absolute importance of `BuildContext`. 
-   - Resolved the famous *"Navigator operation requested with a context that does not include a Navigator"* exception by properly restructuring `MaterialApp` inside `main.dart` and keeping `app.dart` independent.
+## 🛠️ Architecture & Features
 
-2. **State Management Basics:**
-   - Learned the difference between `StatelessWidget` (static UI) and `StatefulWidget` (dynamic/reactive UI).
-   - Mastered `setState()` to update the local `List<String>` array and instantly refresh the UI upon adding a new task.
+- **Reactive State Management:** Upgraded to a `StatefulWidget` architecture to utilize `setState()`, enabling dynamic list updates whenever a new task is created.
+- **Screen Navigation & Data Passing:** Uses `Navigator.push` and `Navigator.pop` to handle bi-directional navigation, utilizing Dart's asynchronous `.then()` future to receive task data back on the main screen.
+- **Resource Management:** Implemented explicit lifecycle handling using `dispose()` on `TextEditingController` instances to prevent memory leaks.
+- **Dynamic Layouts:** Built using Flutter core widgets such as `Scaffold`, `AppBar`, `ListView.builder`, `Card`, and `ListTile` with dynamic index numbering using `CircleAvatar`.
 
-3. **User Input Handling:**
-   - Worked with `TextEditingController` to capture user input text securely.
-   - Practiced resource optimization by overriding the `dispose()` method to memory-manage controllers.
+---
 
-4. **UI Styling & Layouts:**
-   - Designed clean layouts using `Scaffold`, `AppBar`, `Padding`, `Column`, `Card`, and `ListTile`.
-   - Used `CircleAvatar` to dynamically auto-number the tasks based on their index.
+## 🧠 Key Technical Learnings
 
-## 🚀 How to Run Locally
+Building this project reinforced fundamental concepts critical for scaling Flutter applications:
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/arpitpandey-21/todo_app.git](https://github.com/arpitpandey-21/todo_app.git)
+1. **Context & Navigator Hierarchy:** Resolved widget tree context scoping issues by decoupling `MaterialApp` in `main.dart` from the primary screen view in `app.dart`.
+2. **Stateful vs. Stateless Widgets:** Mastered when to hold local state versus rendering static UI elements.
+3. **Controller Optimization:** Gained practical experience capturing user input through controllers while properly managing their memory lifecycle.
+
+---
+
+## 💻 Tech Stack
+
+- **Framework:** Flutter (Dart)
+- **UI Architecture:** Material Design
+- **IDE:** Visual Studio Code
+
+---
+
+*Built with a focus on writing clean, maintainable Dart code and mastering mobile architecture.*
